@@ -1,14 +1,14 @@
 # Разработка приложения «Лёгкая Неделя»
 Программа «Easy Week» или «Лёгкая Неделя» предназначена для автоматического составления индивидуального меню на неделю с учетом вкусовых предпочтений пользователя и желательного размера закладываемых средств на еду
 
-# Участники:
+# Участники
 * Деев Егор [IGlek](https://github.com/orgs/New-Ds/people/IGlek)
 * Ночной Максим [MN1ght](https://github.com/orgs/New-Ds/people/MN1ght)
 * Сапрыкин Пётр [PetrSaprykin](https://github.com/orgs/New-Ds/people/PetrSaprykin)
 * Старков Руслан [RayStar-k](https://github.com/orgs/New-Ds/people/RayStar-k)
 * Пахалюк Илья [Starkcrimea](https://github.com/orgs/New-Ds/people/Starkcrimea)
 
-# Описание процесса выполнения проекта:
+# Описание процесса выполнения проекта
 
 06.02.2023 - 12.02.2023 Распределяем роли; Создаём проект, репозиторий и ветки для работы;
 
