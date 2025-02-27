@@ -10,4 +10,4 @@
 Ветки между собой слиты по следующему принципу: все ветки сливаются в ветку main, в которой произойдёт компиляция и выпуск приложения в релиз.
 
 # Визуальное представление структуры
-![](https://github.com/New-Ds/Easy-Week/blob/docs/Cтруктура%20Git.png?raw=true)
+![](https://github.com/New-Ds/Easy-Week/blob/docs/docs/Cтруктура%20Git.png?raw=true)
