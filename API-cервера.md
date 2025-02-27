@@ -12,11 +12,28 @@
 # Механизм ролей
 * Guest - незарегистрированный пользователь
 
-`
-guest//log_in//{name}//{email}//{password}
+> `guest//log_in//{name}//{email}//{password}`
 
-guest//error
-`
+> `guest//error`
 
 * User - пользователь с базовыми возможностями
+
+> `user//all_products//{id_user}`
+
+> `user//add_product//{id_user}//{name_product}//{b}//{j}//{u}//{weight}//{cost}//{type}`
+
+> `user//add_favorite//{id_user}//{products}//{calories}//{all_cost}//{all_weight}`
+
+> `user//create_menu//{id_user}//{limit_ccal}//{limit_cost}//{limit_weight}`
+
+> `user//reload_menu//{id_user}//{limit_ccal}//{limit_cost}//{limit_weight}`
+
 * Admin - пользователь с доступом к базе данных
+
+> `admin//list_users//{id_user}`
+
+> `admin//const_stat//{id_user}`
+
+> `admin//dynamic_stat//{id_user}`
+
+> `admin//manage_role//{id_user}//{select_id_user}//{n_role}`
